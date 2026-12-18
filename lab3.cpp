@@ -23,7 +23,6 @@ void swapWords(char a[21], char b[21]){
 int main(){
 SetConsoleCP(CP_UTF8);
 SetConsoleOutputCP(CP_UTF8);
-SetConsoleOutputCP(CP_UTF8);
 
 ifstream file("lab3.txt");
     
@@ -203,7 +202,7 @@ int choice = -1;
         if (cin.fail()) {
             cin.clear();
             cin.ignore(10000, '\n');
-            cout << "\nОшибка: нужно ввести цифру от 0 до 4!\n";
+            cout << "\nОшибка: нужно ввести цифру от 0 до 5!\n";
             system("pause");
             continue;
         }
@@ -571,7 +570,7 @@ int choice = -1;
                 break;
             }
             default: {
-                cout << "Ошибка: пункта " << choice << " нет в меню! Введите число от 0 до 10.\n";
+                cout << "Ошибка: пункта " << choice << " нет в меню! Введите число от 0 до 5.\n";
                 break;
             }
         }
